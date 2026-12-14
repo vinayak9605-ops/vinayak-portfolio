@@ -70,3 +70,52 @@
 @media(max-width:850px){.hero{min-height:620px}.hero-art{min-height:410px}.section-pad{padding-top:96px;padding-bottom:96px}.learning-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:650px){.hero{align-items:stretch}.hero-art{min-height:350px}.section-pad{padding-top:82px;padding-bottom:82px}.learning-grid{grid-template-columns:1fr}.learning-card{min-height:125px}.learning-card h3{margin-top:13px}.nav-links{box-shadow:0 18px 25px #25251f12}.hero-actions{gap:18px;flex-wrap:wrap}.hero-foot{font-size:7px;gap:12px}.contact-details{gap:14px}}
 @media(hover:none){.hero-art:hover .prism{transform:translate(-50%,-50%) rotate(-5deg)}}
+
+
+/* Portfolio update: experience, image-led certificates and work evidence */
+.experience{background:#f0efe9}
+.experience-list{border-top:1px solid var(--line);margin-top:8px}
+.experience-card{display:grid;grid-template-columns:190px 1fr;gap:34px;padding:30px 0;border-bottom:1px solid var(--line)}
+.experience-featured{background:#e9e7df;margin:0 -22px;padding:32px 22px;border-bottom:1px solid #d7d4ca}
+.experience-date{font:10px var(--mono);letter-spacing:.08em;color:var(--orange);padding-top:4px}
+.experience-topline{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:12px}
+.experience-tag,.experience-index,.certificate-meta>span:first-child,.certificate-note-label,.visual-evidence-heading{font:9px var(--mono);letter-spacing:.11em;color:#85837a}
+.experience-tag{color:var(--orange)}
+.experience-main h3{font:600 clamp(20px,2.3vw,27px)/1.2 var(--display);letter-spacing:-.045em;margin:0 0 7px}
+.experience-company{font-size:12px;font-weight:600;color:#55544e;margin-bottom:12px}
+.experience-copy{max-width:760px;color:#6c6b64;font-size:12px;line-height:1.8;margin-bottom:14px}
+.experience-skills{display:flex;flex-wrap:wrap;gap:7px}
+.experience-skills span{font-size:10px;color:#57564f;background:#e8e6df;border:1px solid #d9d6cc;padding:7px 10px;border-radius:2px}
+.experience-featured .experience-skills span{background:#f7f6f2}
+.experience-footnote{font-size:10px;color:#89877e;line-height:1.7;margin:18px 0 0}
+.certificate-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.certificate-card{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:18px;background:#fff;border:1px solid var(--line);padding:13px;transition:transform .2s,box-shadow .2s}
+.certificate-card:hover{transform:translateY(-4px);box-shadow:0 12px 30px #22221f12}
+.certificate-image{background:#e9e7df;display:flex;align-items:center;justify-content:center;min-height:170px;overflow:hidden}
+.certificate-image img{display:block;width:100%;height:100%;max-height:230px;object-fit:contain}
+.certificate-meta{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:8px 4px}
+.certificate-meta h3{font:600 17px/1.25 var(--display);letter-spacing:-.04em;margin:12px 0 8px}
+.certificate-meta p{font-size:11px;color:#77766f;line-height:1.6;margin:0 0 18px}
+.certificate-open{font:9px var(--mono);letter-spacing:.08em;color:var(--orange);margin-top:auto}
+.certificate-note{display:flex;justify-content:space-between;align-items:center;background:#e9e7df;margin-top:24px;padding:20px 24px}
+.certificate-note strong{display:block;font:600 16px var(--display);margin:7px 0 3px}
+.certificate-note p{font-size:11px;color:#77766f;margin:0}
+.certificate-note-mark{font:30px var(--display);color:var(--orange)}
+.visual-evidence{margin-top:58px;border-top:1px solid var(--line);padding-top:18px}
+.visual-evidence-heading{display:flex;justify-content:space-between;margin-bottom:17px}
+.visual-evidence-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.visual-evidence-grid a{display:block;background:#e9e7df;overflow:hidden}
+.visual-evidence-grid img{display:block;width:100%;height:145px;object-fit:cover;transition:transform .3s}
+.visual-evidence-grid a:hover img{transform:scale(1.04)}
+.visual-evidence-grid span{display:block;padding:10px 11px;font-size:10px;font-weight:600}
+@media(max-width:760px){
+ .experience-card{grid-template-columns:1fr;gap:10px;padding:24px 0}
+ .experience-featured{margin:0 -12px;padding:24px 12px}
+ .certificate-grid{grid-template-columns:1fr}
+ .certificate-card{grid-template-columns:1fr}
+ .certificate-image{min-height:0}
+ .certificate-image img{max-height:250px}
+ .visual-evidence-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .visual-evidence-grid img{height:125px}
+ .visual-evidence-heading{gap:12px;flex-wrap:wrap}
+}
